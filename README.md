@@ -29,7 +29,9 @@ Pastikan MySQL Server (misalnya melalui Laragon atau XAMPP) sudah berjalan.
 B. Buat basis data baru melalui terminal MySQL atau phpMyAdmin:
 CREATE DATABASE db_penjualan_toko;
 USE db_penjualan_toko;
+
 C. Impor file db_penjualan_toko.sql ke dalam basis data db_penjualan_toko.
+
 D. Jalankan contoh query pengujian JOIN berikut untuk memverifikasi relasi:
 Menampilkan seluruh pelanggan beserta transaksi
 SELECT
