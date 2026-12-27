@@ -25,6 +25,7 @@ Ruang Lingkup & Materi yang Diterapkan
 
 A. Cara Menjalankan di Lingkungan Lokal
 Pastikan MySQL Server (misalnya melalui Laragon atau XAMPP) sudah berjalan.
+
 B. Buat basis data baru melalui terminal MySQL atau phpMyAdmin:
 CREATE DATABASE db_penjualan_toko;
 USE db_penjualan_toko;
