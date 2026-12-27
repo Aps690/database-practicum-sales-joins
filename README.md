@@ -33,7 +33,8 @@ USE db_penjualan_toko;
 C. Impor file db_penjualan_toko.sql ke dalam basis data db_penjualan_toko.
 
 D. Jalankan contoh query pengujian JOIN berikut untuk memverifikasi relasi:
-Menampilkan seluruh pelanggan beserta transaksi
+Menampilkan seluruh pelanggan beserta transaksi.
+
 SELECT
     id_pelanggan,
     nama_pelanggan,
